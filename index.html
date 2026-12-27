@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>k. y ō — Café x Club · DJ Night VIP Invite</title>
+  <meta name="description" content="A VIP DJ club night invitation for k. y ō — Café x Club. Click the emblem to reveal your guest pass." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Club Atmosphere: Sweeping Spotlights, Vinyl Grooves & Laser Horizon -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="club-beam club-beam--left"></div>
+    <div class="club-beam club-beam--right"></div>
+    <div class="ambient-glow ambient-glow--primary"></div>
+    <div class="ambient-glow ambient-glow--secondary"></div>
+    <div class="vinyl-grooves"></div>
+    <div class="laser-grid"></div>
+    <div class="grain-overlay"></div>
+  </div>
+
+  <!-- Aperture Shockwave Transition Layer -->
+  <div class="aperture-portal" id="aperturePortal" aria-hidden="true">
+    <div class="portal-flash"></div>
+    <svg id="portalApertureSvg" viewBox="-120 -120 240 240" class="portal-svg"></svg>
+  </div>
+
+  <!-- Minimal Top Chrome -->
+  <header class="top-chrome">
+    <button class="chrome-brand" id="chromeHomeBtn" type="button" aria-label="Return to k. y o logo">
+      <svg class="chrome-mark" id="miniMarkSvg" viewBox="-115 -115 230 230" aria-hidden="true"></svg>
+      <span class="chrome-word">k. y ō</span>
+    </button>
+
+    <div class="chrome-actions">
+      <div class="slide-indicator" id="slideIndicator" aria-label="Invitation navigation">
+        <button class="dot is-active" data-slide="0" type="button" aria-label="Logo entry"></button>
+        <button class="dot" data-slide="1" type="button" aria-label="VIP club pass"></button>
+      </div>
+      <button class="icon-btn" id="openShareBtn" type="button" title="Customize & copy invite link" aria-label="Customize and copy invite link">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Horizontal Slide Viewport (2 Slides: Logo -> DJ Club VIP Card) -->
+  <main class="viewport" id="viewport">
+    <div class="slide-track" id="slideTrack">
+
+      <!-- SLIDE 0: DJ CLUB LOGO GATE -->
+      <section class="slide slide--logo is-active" data-index="0" aria-label="k. y ō Entry">
+        <div class="logo-stage">
+          <div class="live-chip">
+            <span class="live-dot"></span>
+            <span>DJ CLUB NIGHT</span>
+            <span class="eq-bars eq-bars--sm" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </span>
+          </div>
+
+          <button class="logo-trigger" id="logoTrigger" type="button" aria-label="Open k. y ō VIP club invite card">
+            <span class="bass-ring"></span>
+            <span class="bass-ring bass-ring--delayed"></span>
+
+            <div class="logo-lockup">
+              <div class="logo-icon-wrap">
+                <svg id="heroApertureSvg" class="hero-aperture" viewBox="-115 -115 230 230" aria-hidden="true"></svg>
+              </div>
+              <div class="logo-text-group">
+                <div class="wordmark" aria-label="k. y ō">
+                  <span class="wm-char wm-k">k.</span>
+                  <span class="wm-char wm-y">y</span>
+                  <span class="wm-o-wrap">
+                    <span class="wm-macron" aria-hidden="true"></span>
+                    <span class="wm-char wm-o">o</span>
+                  </span>
+                </div>
+                <div class="wordmark-sub">Café x Club</div>
+              </div>
+            </div>
+          </button>
+
+          <div class="entry-cue" id="entryCue">
+            <span class="cue-line"></span>
+            <span class="cue-label">Special guest invite · Click to see your name</span>
+            <span class="cue-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m13 5 7 7-7 7"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 1: VIP DJ CLUB INVITE CARD -->
+      <section class="slide slide--invite" data-index="1" aria-label="Special Guest Club Invitation Card">
+        <div class="card-stage">
+          <article class="invite-card" id="inviteCard">
+            <div class="card-sweep" aria-hidden="true"></div>
+            <div class="card-glare" id="cardGlare" aria-hidden="true"></div>
+            <div class="card-watermark" aria-hidden="true">
+              <svg id="watermarkApertureSvg" viewBox="-115 -115 230 230"></svg>
+            </div>
+
+            <div class="card-inner">
+              <!-- Club Pass Top Bar -->
+              <div class="card-top stagger-item">
+                <div class="card-eyebrow">
+                  <span class="eyebrow-dot"></span>
+                  <span>VIP CLUB ACCESS</span>
+                </div>
+                <div class="top-right-meta">
+                  <span class="eq-bars" aria-hidden="true">
+                    <i></i><i></i><i></i><i></i><i></i>
+                  </span>
+                  <span class="card-edition" id="cardEdition">NO. 001</span>
+                </div>
+              </div>
+
+              <!-- Guest Name FIRST & Centerpiece -->
+              <div class="card-hero stagger-item">
+                <span class="guest-label">Special Guest Invite</span>
+                <h1 class="guest-name-hero" id="guestName">Xiao ping</h1>
+                <div class="club-pill-row">
+                  <span class="club-pill" id="eventTitle">k. y ō — Café x Club</span>
+                  <span class="club-pill club-pill--accent">DJ SET</span>
+                </div>
+                <p class="event-subtitle" id="eventSubtitle">
+                  Heavy grooves, low strobe lights &amp; late-night pours. Step into the booth side.
+                </p>
+              </div>
+
+              <!-- Soundwave Divider -->
+              <div class="card-divider stagger-item" aria-hidden="true">
+                <span></span>
+                <svg id="dividerMarkSvg" viewBox="-115 -115 230 230" width="22" height="22"></svg>
+                <span></span>
+              </div>
+
+              <!-- Club Event Meta Grid -->
+              <div class="event-meta stagger-item">
+                <div class="meta-cell">
+                  <span class="meta-label">DATE</span>
+                  <span class="meta-value" id="eventDate">Saturday, 24 Jan</span>
+                </div>
+                <div class="meta-cell">
+                  <span class="meta-label">SET TIME</span>
+                  <span class="meta-value meta-value--glow" id="eventTime">11:00 - 2:00</span>
+                </div>
+                <div class="meta-cell meta-cell--full">
+                  <span class="meta-label">VENUE</span>
+                  <span class="meta-value" id="eventVenue">k. y ō Lounge — Street 21</span>
+                  <span class="meta-sub" id="eventAddress">Entrance via the bronze shutter door</span>
+                </div>
+              </div>
+
+              <!-- VIP Barcode Footer Strip -->
+              <div class="vip-footer stagger-item">
+                <div class="vip-barcode" aria-hidden="true"></div>
+                <div class="vip-footer-text">
+                  <span>SEE YOU ON THE FLOOR</span>
+                  <span>ALL NIGHT SOUND</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Minimal Return Pill -->
+          <div class="stage-nav stage-nav--center">
+            <button class="nav-pill" data-go="0" type="button">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 12H5"></path>
+                <path d="m11 19-7-7 7-7"></path>
+              </svg>
+              <span>Back to Logo</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Share / Customize Web Link Modal -->
+  <div class="modal-backdrop" id="shareModal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+      <div class="modal-head">
+        <div>
+          <p class="meta-label">WEB LINK INVITE</p>
+          <h3 id="shareTitle">Customize Guest Pass</h3>
+        </div>
+        <button class="icon-btn" id="closeShareBtn" type="button" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <label class="field">
+          <span class="field-label">Guest Name</span>
+          <input type="text" id="cfgGuest" placeholder="Xiao ping" />
+        </label>
+        <label class="field">
+          <span class="field-label">Event / Label</span>
+          <input type="text" id="cfgTitle" placeholder="k. y ō — Café x Club" />
+        </label>
+        <div class="form-row">
+          <label class="field">
+            <span class="field-label">Date</span>
+            <input type="text" id="cfgDate" placeholder="Saturday, 24 Jan" />
+          </label>
+          <label class="field">
+            <span class="field-label">Set Time</span>
+            <input type="text" id="cfgTime" placeholder="11:00 - 2:00" />
+          </label>
+        </div>
+        <label class="field">
+          <span class="field-label">Venue</span>
+          <input type="text" id="cfgVenue" placeholder="k. y ō Lounge — Street 21" />
+        </label>
+
+        <div class="link-preview">
+          <input type="text" id="generatedUrl" readonly aria-label="Generated shareable invite link" />
+          <button class="btn btn--primary" id="copyUrlBtn" type="button">Copy</button>
+        </div>
+        <p class="modal-hint">Send this link directly to your guest — it opens straight to the logo and reveals their VIP club card.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
